@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shikha | Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    borderRadius: { '2xl': '1.5rem' },
+                    colors: { glass: 'rgba(255, 255, 255, 0.7)' }
+                }
+            }
+        }
+    </script>
+<style>
+    /* Standard CSS3 - No VS Code Warnings */
+    
+    /* Navigation Bar Glass Effect */
+    .glass-nav {
+        position: sticky;
+        top: 0;
+        z-index: 50;
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        background-color: rgba(255, 255, 255, 0.7);
+        border-bottom: 1px solid rgba(226, 232, 240, 1);
+        transition: background-color 0.3s ease;
+    }
+
+    /* Dark Mode support for Glass Nav */
+    .dark .glass-nav {
+        background-color: rgba(15, 23, 42, 0.8);
+        border-bottom: 1px solid rgba(30, 41, 59, 1);
+    }
+
+    /* Navigation Links */
+    .nav-link {
+        color: #475569; /* slate-600 */
+        transition: color 0.2s ease;
+        cursor: pointer;
+    }
+
+    .dark .nav-link {
+        color: #94a3b8; /* slate-400 */
+    }
+
+    .nav-link:hover, .active-link {
+        color: #2563eb !important; /* blue-600 */
+        font-weight: 700;
+    }
+
+    /* Global Cursor Fix for Buttons and Interactive elements */
+    button, 
+    .cursor-pointer, 
+    [onclick],
+    #mobile-menu div {
+        cursor: pointer !important;
+    }
+
+    /* Page Transition */
+    #app-content {
+        transition: opacity 0.4s ease;
+    }
+
+    /* Mobile Menu Specifics */
+    #mobile-menu {
+        top: 100%; /* Sits exactly below the nav */
+        left: 0;
+        right: 0;
+    }
+</style>
+</head>
+<body class="bg-white dark:bg-slate-950 text-slate-900 dark:text-slate-100">
+
+    <nav class="glass-nav">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-black tracking-tighter cursor-pointer" onclick="navigate('home')">SHIKHA</div>
+            
+            <div class="hidden md:flex items-center space-x-8">
+                <span onclick="navigate('home')" class="nav-link cursor-pointer" data-page="home">Home</span>
+                <span onclick="navigate('about')" class="nav-link cursor-pointer" data-page="about">About & Skills</span>
+                <span onclick="navigate('projects')" class="nav-link cursor-pointer" data-page="projects">Projects</span>
+                <span onclick="navigate('experience')" class="nav-link cursor-pointer" data-page="experience">Experience</span>
+                <span onclick="navigate('contact')" class="nav-link cursor-pointer" data-page="contact">Contact</span>
+                <span onclick="navigate('resume')" class="nav-link cursor-pointer" data-page="resume">Resume</span>
+                <button id="theme-toggle" class="p-2 bg-slate-100 dark:bg-slate-800 rounded-xl">
+                    <i data-lucide="moon" class="w-5 h-5 dark:hidden"></i>
+                    <i data-lucide="sun" class="w-5 h-5 hidden dark:block"></i>
+                </button>
+            </div>
+
+            <div class="md:hidden flex items-center gap-4">
+                <button id="theme-toggle-mob" class="p-2"><i data-lucide="moon" class="w-5 h-5"></i></button>
+                <button onclick="toggleMobileMenu()" class="p-2"><i data-lucide="menu" class="w-6 h-6"></i></button>
+            </div>
+        </div>
+
+    <div id="mobile-menu" class="hidden md:hidden absolute top-[73px] left-0 w-full bg-white dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800 p-6 space-y-4 shadow-2xl z-50">
+      <div onclick="navigate('home')" class="nav-link block text-lg font-semibold py-2" data-page="home">Home</div>
+      <div onclick="navigate('about')" class="nav-link block text-lg font-semibold py-2" data-page="about">Skills</div>
+      <div onclick="navigate('projects')" class="nav-link block text-lg font-semibold py-2" data-page="projects">Projects</div>
+      <div onclick="navigate('experience')" class="nav-link block text-lg font-semibold py-2" data-page="experience">Experience</div>
+      <div onclick="navigate('contact')" class="nav-link  block text-lg font-semibold py-2" data-page="contact">Contact</div>
+      <div onclick="navigate('resume')" class="nav-link  block text-lg font-semibold py-2" data-page="resume">Resume</div>
+</div>
+    </nav>
+
+    <main id="app-content" class="min-h-screen container mx-auto px-6 pt-10">
+        </main>
+
+    <footer class="py-12 text-center border-t dark:border-slate-800 mt-20">
+        <p class="text-slate-500 text-sm">© 2026 Shikha Kumari • Research Analyst Portfolio</p>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://unpkg.com/typewriter-effect@latest/dist/core.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
