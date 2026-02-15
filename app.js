@@ -163,7 +163,7 @@ const routes = {
 
             <div class="grid grid-cols-2 gap-4">
                 <div class="p-8 bg-white dark:bg-slate-900 border border-slate-100 dark:border-slate-800 rounded-[2rem] shadow-xl shadow-slate-200/50 dark:shadow-none text-center">
-                    <h3 class="text-4xl font-bold text-blue-600 mb-2">4+</h3>
+                    <h3 class="text-4xl font-bold text-blue-600 mb-2">5+</h3>
                     <p class="text-sm font-bold text-slate-500 uppercase tracking-wide">Years Experience</p>
                 </div>
                 <div class="p-8 bg-slate-900 dark:bg-blue-600 border border-slate-800 rounded-[2rem] shadow-xl text-center text-white">
@@ -384,6 +384,65 @@ const routes = {
                     </div>
                 </div>
             </div>
+             
+            <div class="group relative overflow-hidden rounded-[2rem] bg-white dark:bg-slate-900 border border-slate-100 dark:border-slate-800 hover:shadow-2xl hover:shadow-emerald-500/10 transition-all duration-500">
+    <div class="p-8 md:p-10">
+        <div class="flex justify-between items-start mb-6">
+            <div class="w-12 h-12 bg-emerald-50 dark:bg-emerald-900/30 rounded-2xl flex items-center justify-center text-emerald-600">
+                <i data-lucide="users"></i>
+            </div>
+            <span class="px-3 py-1 bg-blue-100 dark:bg-blue-900/30 text-blue-600 text-[10px] font-black uppercase tracking-tighter rounded-full">US and UK Sector Specialist</span>
+        </div>
+        <span class="text-emerald-600 text-xs font-bold uppercase tracking-widest">Prospecting • Finance</span>
+        <h3 class="text-2xl font-bold mt-2 text-slate-900 dark:text-white group-hover:text-emerald-600 transition-colors">Accounting Firm Mapping</h3>
+        <p class="text-slate-500 dark:text-slate-400 mt-4 leading-relaxed">
+            Targeted identification of high-growth UK accounting firms and the <strong>C-Suite stakeholders</strong> (CFO, Managing Partner) driving tech adoption.
+        </p>
+        <div class="mt-8 flex flex-wrap gap-2">
+            <span class="px-4 py-1.5 bg-slate-50 dark:bg-slate-800 rounded-xl text-[11px] font-bold">Decision Makers</span>
+            <span class="px-4 py-1.5 bg-slate-50 dark:bg-slate-800 rounded-xl text-[11px] font-bold">SalesNav Apollo</span>
+            <span class="px-4 py-1.5 bg-slate-50 dark:bg-slate-800 rounded-xl text-[11px] font-bold">Intent Data</span>
+        </div>
+    </div>
+</div>
+<div class="group relative overflow-hidden rounded-[2rem] bg-white dark:bg-slate-900 border border-slate-100 dark:border-slate-800 hover:shadow-2xl hover:shadow-amber-500/10 transition-all duration-500">
+    <div class="p-8 md:p-10">
+        <div class="flex justify-between items-start mb-6">
+            <div class="w-12 h-12 bg-amber-50 dark:bg-amber-900/30 rounded-2xl flex items-center justify-center text-amber-600">
+                <i data-lucide="user-check"></i>
+            </div>
+            <span class="px-3 py-1 bg-blue-100 dark:bg-blue-900/30 text-blue-600 text-[10px] font-black uppercase tracking-tighter rounded-full">Global Operations</span>
+        </div>
+        <span class="text-amber-600 text-xs font-bold uppercase tracking-widest">Strategic Sourcing • Legal</span>
+        <h3 class="text-2xl font-bold mt-2 text-slate-900 dark:text-white group-hover:text-amber-600 transition-colors">LPO Executive Search</h3>
+        <p class="text-slate-500 dark:text-slate-400 mt-4 leading-relaxed">
+            Granular lead generation across LPO providers, locating <strong>Heads of Legal Ops</strong> and <strong>VPs of Transformation</strong> across global hubs.
+        </p>
+        <div class="mt-8 flex flex-wrap gap-2">
+            <span class="px-4 py-1.5 bg-slate-50 dark:bg-slate-800 rounded-xl text-[11px] font-bold">Org Mapping</span>
+            <span class="px-4 py-1.5 bg-slate-50 dark:bg-slate-800 rounded-xl text-[11px] font-bold">Direct Dials</span>
+            <span class="px-4 py-1.5 bg-slate-50 dark:bg-slate-800 rounded-xl text-[11px] font-bold">B2B Lead Gen</span>
+        </div>
+    </div>
+</div>
+<div class="group relative overflow-hidden rounded-[2rem] bg-white dark:bg-slate-900 border border-slate-100 dark:border-slate-800 hover:shadow-2xl hover:shadow-rose-500/10 transition-all duration-500">
+    <div class="p-8 md:p-10">
+        <div class="flex justify-between items-start mb-6">
+            <div class="w-12 h-12 bg-rose-50 dark:bg-rose-900/30 rounded-2xl flex items-center justify-center text-rose-600">
+                <i data-lucide="target"></i>
+            </div>
+            <span class="px-3 py-1 bg-blue-100 dark:bg-blue-900/30 text-blue-600 text-[10px] font-black uppercase tracking-tighter rounded-full">Growth Specialist</span>
+        </div>
+        <span class="text-rose-600 text-xs font-bold uppercase tracking-widest">Outreach • Marketing</span>
+        <h3 class="text-2xl font-bold mt-2 text-slate-900 dark:text-white group-hover:text-rose-600 transition-colors">MarTech Lead Discovery</h3>
+        <p class="text-slate-500 dark:text-slate-400 mt-4 leading-relaxed">
+            Extracting <strong>CMO and Agency Founder</strong> contacts from firms investing heavily in paid media and enterprise marketing stacks.
+        </p>
+        <div class="mt-8 flex flex-wrap gap-2">
+            <span class="px-4 py-1.5 bg-slate-50 dark:bg-slate-800 rounded-xl text-[11px] font-bold">C-Level Leads</span>
+            <span class="px-4 py-1.5 bg-slate-50 dark:bg-slate-800 rounded-xl text-[11px] font-bold">Verified Emails</span>
+            <span class="px-4 py-1.5 bg-slate-50 dark:bg-slate-800 rounded-xl text-[11px] font-bold">ICP Alignment</span>
+        </div>
         </div>
     </div>
 `,
@@ -403,7 +462,7 @@ const routes = {
             
             <div class="relative">
                 <div class="absolute -left-[41px] top-1 w-5 h-5 bg-blue-600 rounded-full border-4 border-white dark:border-slate-950 shadow-[0_0_15px_rgba(37,99,235,0.4)]"></div>
-                <span class="inline-block px-3 py-1 rounded-full bg-blue-50 dark:bg-blue-900/30 text-blue-600 text-xs font-bold tracking-widest mb-4">2025 — PRESENT</span>
+                <span class="inline-block px-3 py-1 rounded-full bg-blue-50 dark:bg-blue-900/30 text-blue-600 text-xs font-bold tracking-widest mb-4">August 2025 — PRESENT</span>
                 
                 <div class="flex flex-col md:flex-row md:items-center gap-2 mb-4">
                     <h3 class="text-3xl font-bold text-slate-900 dark:text-white">Sr. Research Analyst</h3>
@@ -428,7 +487,7 @@ const routes = {
 
             <div class="relative">
                 <div class="absolute -left-[41px] top-1 w-5 h-5 bg-slate-200 dark:bg-slate-700 rounded-full border-4 border-white dark:border-slate-950"></div>
-                <span class="text-slate-400 font-bold text-sm uppercase tracking-wider mb-4 block">2021 — 2025</span>
+                <span class="text-slate-400 font-bold text-sm uppercase tracking-wider mb-4 block">March 2021 — July 2025</span>
                 
                 <h3 class="text-2xl font-bold text-slate-900 dark:text-white">Sr. Research Analyst (Team Lead)</h3>
                 <p class="text-lg text-slate-500 font-medium mb-4">Head Field Solutions Pvt. Ltd.</p>
